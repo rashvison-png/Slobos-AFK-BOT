@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "RashVison.aternos.me:62594",
+    "ip": "RashVison.aternos.me",
     "port": 62594,
     "version": "1.21.1"
   },
